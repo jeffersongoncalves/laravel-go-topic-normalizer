@@ -2,6 +2,10 @@
 
 # Laravel Go Topic Normalizer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-topic-normalizer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-topic-normalizer?style=flat-square)](LICENSE.md)
+
 Turn free-form tags and topics into unique, GitHub-style slugs in [Laravel for Go](https://go.laravel.com): transliterated, lowercased, hyphenated, length-filtered, de-duplicated and capped.
 
 Go port of [jeffersongoncalves/laravel-topic-normalizer](https://github.com/jeffersongoncalves/laravel-topic-normalizer).
